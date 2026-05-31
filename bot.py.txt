@@ -1,0 +1,6 @@
+bot.py
+requirements.txt
+vk_api
+requests
+Procfile
+worker: python bot.py
